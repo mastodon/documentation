@@ -40,8 +40,8 @@ Once you have clicked **Save and enable**, a request is sent to the relay. Some 
 
 Here is a non-exhaustive list of public relays:
 
-- `relay@relay.infosec.exchange`
-- `relay@relay.fedibird.com`
+- [Infosec.exchange relay](https://relay.infosec.exchange), maintained by [Jerry](https://infosec.exchange/@jerry)
+- [Fedibird relay](https://relay.fedibird.com), maintained by [Noelabo](https://fedibird.com/@noellabo)
 
 ## For relay implementers
 
