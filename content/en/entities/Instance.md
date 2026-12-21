@@ -483,7 +483,7 @@ aliases: [
 ### `wrapstodon` {#wrapstodon}
 
 **Description:** The current Wrapstodon ([Annual report]({{< relref "methods/annual_reports" >}}) campaign identifier (year), if any.\
-**Type:** {{<nullable>}} String\
+**Type:** {{<nullable>}} Integer\
 **Version history:**\
 4.6.0 - added
 
