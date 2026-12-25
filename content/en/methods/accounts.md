@@ -472,7 +472,7 @@ Note that the integer index does not actually matter - fields will be populated 
     "-99999999999999999999999999999999": {
       "name": "4th",
       "value": "field"
-    },
+    }
   }
 }
 ```
