@@ -160,4 +160,4 @@ If you use Elasticsearch, run the following command to rebuild the indices (this
 RAILS_ENV=production ./bin/tootctl search deploy
 ```
 
-You can check [whatsmydns.net](https://whatsmydns.net/) to see the progress of DNS propagation. To jumpstart the process, you can always edit your own `/etc/hosts` file to point to your new server so you can start playing around with it early.
+You can check [whatsmydns.net](https://whatsmydns.net/) or [dns.tools](https://dns.tools/propagation) to see the progress of DNS propagation. To jumpstart the process, you can always edit your own `/etc/hosts` file to point to your new server so you can start playing around with it early.
